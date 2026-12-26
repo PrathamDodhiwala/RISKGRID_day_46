@@ -1,0 +1,17 @@
+check,passed,total,max_abs_error
+Equal weight historical VaR/ES,256,256,3.637978807091713e-12
+Equal weight ledger,5394,5394,4.656612873077393e-10
+Equal weight risk attribution,35,35,1.93421667571414e-16
+Equal weight weight sum,1,1,2.55351295663786e-15
+Global minimum variance historical VaR/ES,256,256,3.637978807091713e-12
+Global minimum variance ledger,5394,5394,4.656612873077393e-10
+Global minimum variance risk attribution,35,35,3.3610267347050637e-16
+Global minimum variance weight sum,1,1,1.5543122344752192e-15
+Maximum Sharpe historical VaR/ES,256,256,7.275957614183426e-12
+Maximum Sharpe ledger,5394,5394,4.656612873077393e-10
+Maximum Sharpe risk attribution,35,35,1.9914625504213745e-15
+Maximum Sharpe weight sum,1,1,1.1102230246251565e-15
+Risk parity historical VaR/ES,256,256,7.275957614183426e-12
+Risk parity ledger,5394,5394,4.656612873077393e-10
+Risk parity risk attribution,35,35,1.8257964584655895e-16
+Risk parity weight sum,1,1,1.2212453270876722e-15

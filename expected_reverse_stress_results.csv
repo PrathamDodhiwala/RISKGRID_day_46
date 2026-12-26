@@ -1,0 +1,13 @@
+strategy,shock,boundary,status
+Equal weight,market decline,0.2,strict above boundary
+Equal weight,largest sector decline,1.4000000000000035,no breach within 100% if boundary >=1
+Equal weight,volatility multiplier,1.5369338708412332,strict above boundary
+Global minimum variance,market decline,0.2,strict above boundary
+Global minimum variance,largest sector decline,1.2065983466498473,no breach within 100% if boundary >=1
+Global minimum variance,volatility multiplier,1.554833016396345,strict above boundary
+Maximum Sharpe,market decline,0.2,strict above boundary
+Maximum Sharpe,largest sector decline,0.8000000000000024,strict above boundary
+Maximum Sharpe,volatility multiplier,1.2844001334151631,strict above boundary
+Risk parity,market decline,0.2,strict above boundary
+Risk parity,largest sector decline,1.3471799718759088,no breach within 100% if boundary >=1
+Risk parity,volatility multiplier,1.5434432114997365,strict above boundary

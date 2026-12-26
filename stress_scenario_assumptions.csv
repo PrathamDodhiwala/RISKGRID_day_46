@@ -1,0 +1,13 @@
+scenario,market_return,sector,sector_increment,vol_multiplier,correlation_blend,spread_multiplier
+Base,0.0,,0.0,1.0,0.0,1
+Broad equity decline,-0.15,,0.0,1.5,0.0,1
+Technology crash,0.0,IT,-0.35,1.5,0.1,1
+Manufacturing recession,0.0,Manufacturing,-0.25,1.3,0.1,1
+Banking deterioration,0.0,Banking,-0.3,1.4,0.1,1
+Inflation shock,-0.08,,0.0,1.3,0.1,1
+Rates increase,-0.07,,0.0,1.2,0.1,1
+Rates decline,0.05,,0.0,1.0,0.0,1
+Volatility doubling,0.0,,0.0,2.0,0.0,1
+Correlation convergence,0.0,,0.0,1.0,0.6,1
+Liquidity deterioration,0.0,,0.0,1.0,0.0,3
+Combined severe,-0.25,IT,-0.15,2.0,0.6,3
