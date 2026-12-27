@@ -1,4 +1,9 @@
 # RISKGRID / Day 46
+
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
 Portfolio Risk Cartography Studio. Synthetic financial research only.
 
 ## Windows setup
